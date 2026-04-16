@@ -1,0 +1,17 @@
+{
+  "nota": "Este archivo se genera automáticamente al ejecutar 3_detectar_fraude.py",
+  "instrucciones": "Corre: cd codigo && python 3_detectar_fraude.py",
+  "resumen": {
+    "total_lotes": 0,
+    "total_ubicaciones": 0,
+    "total_ciclos_cortos": 0,
+    "total_nombres_fantasma": 0,
+    "total_personas_fantasma": 0,
+    "monto_en_riesgo": 0
+  },
+  "lotes_sospechosos": [],
+  "ubicaciones_anomalas": [],
+  "ciclos_cortos": [],
+  "nombres_fantasma": [],
+  "personas_fantasma": []
+}

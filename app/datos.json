@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "ultima_actualizacion": "2025-04-15",
+  "nota": "Datos de ejemplo — reemplazar con hallazgos.json real tras ejecutar los scripts",
+  "personas": [
+    {
+      "nombre": "JOSE ANTONIO LOPEZ RAMIREZ",
+      "rfc": "LORA750315AB1",
+      "total_empresas": 80,
+      "nivel_riesgo": "CRITICO",
+      "colonias": "Cuautitlán; Cuautitlán Izcalli",
+      "primera_empresa": "2023-03-15",
+      "ultima_empresa": "2023-03-15",
+      "patron": "Lote de empresas en 2023-03-15",
+      "empresas_muestra": [
+        "SERVICIOS DEL NORTE SA DE CV",
+        "CONSULTORIA NACIONAL SA DE CV",
+        "DISTRIBUIDORA INTEGRAL SA DE CV",
+        "TRADING PROFESIONAL SA DE CV",
+        "HOLDING EXPRESS SA DE CV"
+      ],
+      "dependencias_involucradas": ["SEDESOL", "SEP", "IMSS"],
+      "monto_estimado": 45000000
+    },
+    {
+      "nombre": "JUANA ESPERANZA HILAMA LOPEZ",
+      "rfc": "HILJ680420CD2",
+      "total_empresas": 60,
+      "nivel_riesgo": "CRITICO",
+      "colonias": "Nezahualcóyotl; Chimalhuacán",
+      "primera_empresa": "2023-07-22",
+      "ultima_empresa": "2023-07-22",
+      "patron": "Lote de empresas en 2023-07-22 — posible robo de identidad",
+      "empresas_muestra": [
+        "SOLUCIONES GLOBAL SA DE CV",
+        "COMERCIALIZADORA MX SA DE CV",
+        "INTEGRADORA DE MEXICO SA DE CV",
+        "CONSTRUCTORA PLUS SA DE CV",
+        "DESARROLLADORA CAPITAL SA DE CV"
+      ],
+      "dependencias_involucradas": ["SEDATU", "CONAGUA", "SCT"],
+      "monto_estimado": 32000000
+    },
+    {
+      "nombre": "VERONICA ESPERANZA JIMENEZ MORALES",
+      "rfc": "JIMV820901EF3",
+      "total_empresas": 55,
+      "nivel_riesgo": "ALTO",
+      "colonias": "Iztapalapa; Gustavo A. Madero",
+      "primera_empresa": "2022-01-10",
+      "ultima_empresa": "2024-06-30",
+      "patron": "Representante legal de múltiples empresas",
+      "empresas_muestra": [
+        "OPERACIONES PREMIER SA DE CV",
+        "MULTISERVICIOS DEL VALLE SA DE CV",
+        "ASESORIA METROPOLITANA SA DE CV",
+        "GRUPO NACIONAL SAPI DE CV",
+        "CORPORATIVO PROFESIONAL SA DE CV"
+      ],
+      "dependencias_involucradas": ["IMSS", "ISSSTE"],
+      "monto_estimado": 18000000
+    },
+    {
+      "nombre": "CONCEPCION REFUGIO VAZQUEZ TELLEZ",
+      "rfc": "VATC590714GH4",
+      "total_empresas": 52,
+      "nivel_riesgo": "ALTO",
+      "colonias": "Ecatepec de Morelos; Cuautitlán",
+      "primera_empresa": "2021-05-03",
+      "ultima_empresa": "2023-11-20",
+      "patron": "Representante legal de múltiples empresas — posible robo de identidad",
+      "empresas_muestra": [
+        "DISTRIBUIDORA NORTE MX SA DE CV",
+        "SERVICIOS INTEGRALES CDMX SA DE CV",
+        "CONSULTORIA EXPRESS SAPI DE CV",
+        "TRADING GLOBAL SA DE CV",
+        "HOLDING DEL VALLE SA DE CV"
+      ],
+      "dependencias_involucradas": ["SEMARNAT", "PEMEX", "CFE"],
+      "monto_estimado": 22500000
+    }
+  ]
+}

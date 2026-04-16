@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Consulta si tu identidad fue usada para crear empresas fantasma en México.">
+  <title>Transparencia MX — Detector de Fraude Corporativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── HEADER ──────────────────────────────────────────────────────────── -->
+<header>
+  <div class="logo">🔍</div>
+  <h1>Transparencia <span>MX</span></h1>
+  <p>Detector de Fraude de Identidad Corporativo · Cuautitlán &amp; CDMX</p>
+</header>
+
+<!-- ── CONTENIDO PRINCIPAL ─────────────────────────────────────────────── -->
+<main class="container">
+
+  <!-- Estadísticas rápidas -->
+  <div class="stats">
+    <div class="stat">
+      <div class="num" id="stat-personas">—</div>
+      <div class="lbl">Personas en riesgo</div>
+    </div>
+    <div class="stat">
+      <div class="num" id="stat-criticos">—</div>
+      <div class="lbl">Casos críticos</div>
+    </div>
+    <div class="stat">
+      <div class="num" id="stat-monto">—</div>
+      <div class="lbl">MXN en riesgo</div>
+    </div>
+  </div>
+
+  <!-- Formulario de búsqueda -->
+  <div class="search-card">
+    <h2>🔎 Consulta tu identidad</h2>
+
+    <div class="form-group">
+      <label for="inp-nombre">Nombre completo</label>
+      <input
+        type="text"
+        id="inp-nombre"
+        placeholder="Ej: Juana Esperanza Hilama López"
+        autocomplete="off"
+        spellcheck="false"
+      >
+    </div>
+
+    <div class="form-group">
+      <label for="inp-rfc">RFC (opcional pero recomendado)</label>
+      <input
+        type="text"
+        id="inp-rfc"
+        placeholder="Ej: HILJ680420CD2"
+        autocomplete="off"
+        spellcheck="false"
+        maxlength="13"
+      >
+    </div>
+
+    <button class="btn-buscar" id="btn-buscar" onclick="buscar()">
+      Consultar ahora
+    </button>
+    <div class="spinner" id="spinner"></div>
+  </div>
+
+  <!-- Panel de resultados -->
+  <div id="resultado"></div>
+
+  <!-- Información adicional -->
+  <div class="info-section">
+    <h3>¿Cómo funciona este detector?</h3>
+    <p>
+      Analizamos datos públicos (SAT, Compranet, registros de empresas) y detectamos
+      5 patrones anómalos que indican fraude corporativo: lotes de empresas creadas el
+      mismo día, múltiples empresas en una misma dirección, contratos de ciclo corto
+      (dinero que entra y sale en menos de 7 días), nombres genéricos de empresas fantasma,
+      y personas que aparecen como dueñas de 50+ empresas.
+    </p>
+    <p style="margin-top:.8rem">
+      Si encuentras tu nombre, <strong>no significa automáticamente que hay fraude</strong>,
+      sino que existen indicadores que requieren verificación. Consulta la guía de denuncia
+      para tomar acción.
+    </p>
+  </div>
+
+</main>
+
+<!-- ── MODAL DENUNCIA ───────────────────────────────────────────────────── -->
+<div class="modal-overlay" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <button class="modal-close" onclick="cerrarModal()" aria-label="Cerrar">✕</button>
+    <h3 id="modal-titulo">🚨 Cómo denunciar fraude de identidad</h3>
+
+    <p>Si encontraste tu nombre en esta base de datos, sigue estos pasos:</p>
+
+    <ol>
+      <li>
+        <strong>Denuncia ante la FGR (Fiscalía General de la República)</strong><br>
+        <a href="https://www.fgr.org.mx/servicios/denuncia-anonima" target="_blank" rel="noopener">
+          fgr.org.mx → Denuncia
+        </a>
+        — delito: usurpación de identidad / fraude.
+      </li>
+      <li>
+        <strong>Reporta ante el SAT</strong><br>
+        Solicita un certificado de situación fiscal y verifica que no haya empresas activas
+        a tu nombre. Llama al <strong>800 463 6728</strong>.
+      </li>
+      <li>
+        <strong>Cancela las empresas fraudulentas</strong><br>
+        Acude al Registro Público de Comercio con tu INE y CURP para iniciar el proceso
+        de cancelación de empresas que no reconoces.
+      </li>
+      <li>
+        <strong>Levanta acta ante el MP</strong><br>
+        Presenta denuncia en el Ministerio Público más cercano por
+        <em>robo de identidad</em> (artículo 210 bis del Código Penal Federal).
+      </li>
+      <li>
+        <strong>Contacta a una ONG anti-corrupción</strong><br>
+        IMCO, Mexicanos contra la Corrupción o tu defensoría de derechos humanos estatal
+        pueden orientarte de forma gratuita.
+      </li>
+    </ol>
+
+    <p style="margin-top:1.2rem;color:#666;font-size:.78rem">
+      Guarda una captura de pantalla de esta alerta como evidencia.
+    </p>
+
+    <button class="btn-denunciar" onclick="cerrarModal()" style="margin-top:1rem">
+      Entendido
+    </button>
+  </div>
+</div>
+
+<!-- ── FOOTER ──────────────────────────────────────────────────────────── -->
+<footer>
+  <p>
+    Transparencia MX · Código abierto ·
+    <a href="https://github.com/tu-usuario/transparencia-mx" target="_blank" rel="noopener">
+      GitHub
+    </a>
+    · Datos de demostración
+  </p>
+  <p style="margin-top:.4rem">
+    Los datos mostrados son indicadores estadísticos, no pruebas legales.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
